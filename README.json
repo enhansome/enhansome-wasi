@@ -19,7 +19,7 @@
             "open_issues": 241,
             "owner": "WebAssembly",
             "repo": "WASI",
-            "stars": 5855,
+            "stars": 5856,
             "topics": [
               "http",
               "os",
@@ -45,7 +45,7 @@
             "open_issues": 241,
             "owner": "WebAssembly",
             "repo": "WASI",
-            "stars": 5855,
+            "stars": 5856,
             "topics": [
               "http",
               "os",
@@ -71,7 +71,7 @@
             "open_issues": 241,
             "owner": "WebAssembly",
             "repo": "WASI",
-            "stars": 5855,
+            "stars": 5856,
             "topics": [
               "http",
               "os",
@@ -94,10 +94,10 @@
             "language": "CMake",
             "license": "Apache-2.0",
             "last_commit": "2026-11-19T22:07:55Z",
-            "open_issues": 35,
+            "open_issues": 36,
             "owner": "WebAssembly",
             "repo": "wasi-sdk",
-            "stars": 1666,
+            "stars": 1667,
             "topics": [
               "llvm",
               "sysroot",
@@ -129,7 +129,7 @@
             "open_issues": 191,
             "owner": "wasmerio",
             "repo": "wasmer",
-            "stars": 21262,
+            "stars": 21263,
             "topics": [
               "emscripten",
               "linux",
@@ -157,11 +157,11 @@
             "id": 101767772,
             "language": "Rust",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T00:02:43Z",
+            "last_commit": "2026-11-29T20:11:55Z",
             "open_issues": 875,
             "owner": "bytecodealliance",
             "repo": "wasmtime",
-            "stars": 18909,
+            "stars": 18913,
             "topics": [
               "aot",
               "cranelift",
@@ -196,7 +196,7 @@
             "open_issues": 22,
             "owner": "wasm3",
             "repo": "wasm3",
-            "stars": 8101,
+            "stars": 8100,
             "topics": [
               "containers",
               "cosmopolitan",
@@ -546,11 +546,11 @@
                 "id": 101767772,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T00:02:43Z",
+                "last_commit": "2026-11-29T20:11:55Z",
                 "open_issues": 875,
                 "owner": "bytecodealliance",
                 "repo": "wasmtime",
-                "stars": 18909,
+                "stars": 18913,
                 "topics": [
                   "aot",
                   "cranelift",
@@ -813,7 +813,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T00:41:54.351Z",
+    "last_updated": "2026-11-30T01:27:40.717Z",
     "original_repository_info": {
       "archived": false,
       "description": "😎 Curated list of awesome things regarding WebAssembly WASI ecosystem.",
