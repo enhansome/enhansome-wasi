@@ -26,17 +26,17 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 * [WASI GitHub Repo](https://github.com/webassembly/WASI) ⭐ 5,856 | 🐛 241 | 🌐 Rust | 📅 2026-11-01
 * [WASI Preview API (Previously known as WASI-Core)](https://github.com/WebAssembly/WASI/blob/master/phases/snapshot/docs.md) ⭐ 5,856 | 🐛 241 | 🌐 Rust | 📅 2026-11-01
 * [WASI CG Meetings](https://github.com/WebAssembly/WASI/tree/master/meetings) ⭐ 5,856 | 🐛 241 | 🌐 Rust | 📅 2026-11-01
-* [WASI SDK](https://github.com/CraneStation/wasi-sdk) ⭐ 1,667 | 🐛 36 | 🌐 CMake | 📅 2026-11-19
+* [WASI SDK](https://github.com/CraneStation/wasi-sdk) ⭐ 1,668 | 🐛 37 | 🌐 CMake | 📅 2026-11-30
 * [Official Website](http://wasi.dev/)
 * [Mozilla Announcement](https://hacks.mozilla.org/2019/03/standardizing-wasi-a-webassembly-system-interface/)
 
 ## WASI-compatible Runtimes
 
-* [Wasmer](https://github.com/wasmerio/wasmer) ⭐ 21,263 | 🐛 191 | 🌐 Rust | 📅 2026-11-25
-* [Wasmtime](https://github.com/cranestation/wasmtime) ⭐ 18,913 | 🐛 875 | 🌐 Rust | 📅 2026-11-29
-* [wasm3](https://github.com/wasm3/wasm3) ⭐ 8,100 | 🐛 22 | 🌐 C | 📅 2026-09-30
+* [Wasmer](https://github.com/wasmerio/wasmer) ⭐ 21,265 | 🐛 192 | 🌐 Rust | 📅 2026-11-30
+* [Wasmtime](https://github.com/cranestation/wasmtime) ⭐ 18,922 | 🐛 867 | 🌐 Rust | 📅 2026-12-01
+* [wasm3](https://github.com/wasm3/wasm3) ⭐ 8,102 | 🐛 22 | 🌐 C | 📅 2026-09-30
 * [Lucet](https://github.com/fastly/lucet) ⚠️ Archived
-* [WAVM](https://github.com/WAVM/WAVM) ⭐ 2,791 | 🐛 29 | 🌐 C++ | 📅 2026-04-05
+* [WAVM](https://github.com/WAVM/WAVM) ⭐ 2,790 | 🐛 29 | 🌐 C++ | 📅 2026-04-05
 * [wasm2cil](https://github.com/ericsink/wasm2cil) ⭐ 297 | 🐛 6 | 🌐 C | 📅 2020-06-14
 
 ## Utilities
@@ -63,7 +63,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 
 ### C
 
-* [WASI C Tutorial](https://github.com/CraneStation/wasmtime/blob/master/docs/WASI-tutorial.md) ⭐ 18,913 | 🐛 875 | 🌐 Rust | 📅 2026-11-29
+* [WASI C Tutorial](https://github.com/CraneStation/wasmtime/blob/master/docs/WASI-tutorial.md) ⭐ 18,922 | 🐛 867 | 🌐 Rust | 📅 2026-12-01
 * [Wasm Clang](https://github.com/binji/wasm-clang) ⭐ 345 | 🐛 10 | 🌐 JavaScript | 📅 2023-12-07
 * [quickjs](https://github.com/saghul/wasi-lab/tree/master/qjs-wasi) ⭐ 119 | 🐛 4 | 🌐 C | 📅 2021-06-08
 * [duktape](https://github.com/saghul/wasi-lab/tree/master/wasiduk) ⭐ 119 | 🐛 4 | 🌐 C | 📅 2021-06-08
@@ -117,4 +117,4 @@ To the extent possible under law, [Wasmer, Inc.](https://github.com/wasmerio) ha
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
