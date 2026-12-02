@@ -23,18 +23,18 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 
 ## General Resources
 
-* [WASI GitHub Repo](https://github.com/webassembly/WASI) ⭐ 5,856 | 🐛 241 | 🌐 Rust | 📅 2026-11-01
-* [WASI Preview API (Previously known as WASI-Core)](https://github.com/WebAssembly/WASI/blob/master/phases/snapshot/docs.md) ⭐ 5,856 | 🐛 241 | 🌐 Rust | 📅 2026-11-01
-* [WASI CG Meetings](https://github.com/WebAssembly/WASI/tree/master/meetings) ⭐ 5,856 | 🐛 241 | 🌐 Rust | 📅 2026-11-01
-* [WASI SDK](https://github.com/CraneStation/wasi-sdk) ⭐ 1,668 | 🐛 37 | 🌐 CMake | 📅 2026-11-30
+* [WASI GitHub Repo](https://github.com/webassembly/WASI) ⭐ 5,856 | 🐛 241 | 🌐 Rust | 📅 2026-12-01
+* [WASI Preview API (Previously known as WASI-Core)](https://github.com/WebAssembly/WASI/blob/master/phases/snapshot/docs.md) ⭐ 5,856 | 🐛 241 | 🌐 Rust | 📅 2026-12-01
+* [WASI CG Meetings](https://github.com/WebAssembly/WASI/tree/master/meetings) ⭐ 5,856 | 🐛 241 | 🌐 Rust | 📅 2026-12-01
+* [WASI SDK](https://github.com/CraneStation/wasi-sdk) ⭐ 1,668 | 🐛 36 | 🌐 CMake | 📅 2026-12-01
 * [Official Website](http://wasi.dev/)
 * [Mozilla Announcement](https://hacks.mozilla.org/2019/03/standardizing-wasi-a-webassembly-system-interface/)
 
 ## WASI-compatible Runtimes
 
-* [Wasmer](https://github.com/wasmerio/wasmer) ⭐ 21,265 | 🐛 192 | 🌐 Rust | 📅 2026-11-30
-* [Wasmtime](https://github.com/cranestation/wasmtime) ⭐ 18,922 | 🐛 867 | 🌐 Rust | 📅 2026-12-01
-* [wasm3](https://github.com/wasm3/wasm3) ⭐ 8,102 | 🐛 22 | 🌐 C | 📅 2026-09-30
+* [Wasmer](https://github.com/wasmerio/wasmer) ⭐ 21,273 | 🐛 192 | 🌐 Rust | 📅 2026-11-30
+* [Wasmtime](https://github.com/cranestation/wasmtime) ⭐ 18,928 | 🐛 866 | 🌐 Rust | 📅 2026-12-02
+* [wasm3](https://github.com/wasm3/wasm3) ⭐ 8,103 | 🐛 22 | 🌐 C | 📅 2026-09-30
 * [Lucet](https://github.com/fastly/lucet) ⚠️ Archived
 * [WAVM](https://github.com/WAVM/WAVM) ⭐ 2,790 | 🐛 29 | 🌐 C++ | 📅 2026-04-05
 * [wasm2cil](https://github.com/ericsink/wasm2cil) ⭐ 297 | 🐛 6 | 🌐 C | 📅 2020-06-14
@@ -63,7 +63,7 @@ Please read the [contribution guidelines](CONTRIBUTING.md) if you want to contri
 
 ### C
 
-* [WASI C Tutorial](https://github.com/CraneStation/wasmtime/blob/master/docs/WASI-tutorial.md) ⭐ 18,922 | 🐛 867 | 🌐 Rust | 📅 2026-12-01
+* [WASI C Tutorial](https://github.com/CraneStation/wasmtime/blob/master/docs/WASI-tutorial.md) ⭐ 18,928 | 🐛 866 | 🌐 Rust | 📅 2026-12-02
 * [Wasm Clang](https://github.com/binji/wasm-clang) ⭐ 345 | 🐛 10 | 🌐 JavaScript | 📅 2023-12-07
 * [quickjs](https://github.com/saghul/wasi-lab/tree/master/qjs-wasi) ⭐ 119 | 🐛 4 | 🌐 C | 📅 2021-06-08
 * [duktape](https://github.com/saghul/wasi-lab/tree/master/wasiduk) ⭐ 119 | 🐛 4 | 🌐 C | 📅 2021-06-08
@@ -117,4 +117,4 @@ To the extent possible under law, [Wasmer, Inc.](https://github.com/wasmerio) ha
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
